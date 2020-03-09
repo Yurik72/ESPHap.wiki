@@ -2,22 +2,33 @@ Instruction:
 1. Prepare Arduino for work with ESP8266, try look (https://randomnerdtutorials.com/how-to-install-esp8266-board-arduino-ide/)
 2. Download the library https://github.com/Yurik72/ESPHap and unzip it into the Arduino library folder. For Windows, this is usually
 C: \ Users \ <username> \ Documents \ Arduino \ libraries
-3. From the attached archive https://github.com/Yurik72/ESPHap/tree/master/wolfssl unpack wolfSSL_3_13_0.rar into the same folder of the Arduino libraries. Better call her wolfsll
+3. From the attached archive https://github.com/Yurik72/ESPHap/tree/master/wolfssl unpack wolfSSL_3_13_0.rar into the same folder of the Arduino libraries. Better name it "wolfsll"
+
 4. Download or install the library https://github.com/tzapu/WiFiManager
+
 4.1 Open the sketch https://github.com/Yurik72/ESPHap/tree/master/examples/Sonoff_basic. You can  correct GPIO, different models and bulbs may differ ...
 5. Next, prepare Sonoff, for example, see here https://medium.com/@jeffreyroshan/flashing-a-custom-firmware-to-sonoff-wifi-switch-with-arduino-ide-402e5a2f77b in detail or google
-5.1. Soldering a comb
+
+5.1. Soldering a shield
+
 5.2 Through the USB UART adapter we connect 3.3v-> 3.3v, GND-> GND, RX-> TX, TX-> RX. Sonoff must be disconnected from 220v!
+
 5.3 Connect USB UART to the computer. In Arduino, select acc. COM port and ESP8285 board (no mistake !!!!)
+
 5.4 If USB UART with the reset button, then press the firmware download button, wait for the download message and press and hold the button on Sonoff and press the Reset button, wait for the download to start, after that the button on Sonoff can be released
 If without the Reset button, then remove the USB from the computer, press and hold the button on the Sonoff, insert the USB and click "download". After the download starts, you can release the button.
 All this is necessary to put Sonoff in boot mode (GPIO0 on GND at the time of power-up)
 
 6. After the download is done, Sonoff starts in Access Point mode, find the WiFi point named "ES" and connect
+
 7. After the connection, you will probably be redirected to the start page, if not, enter 192.168.1.4 in the browser and select your Wifi, set the password
+
 8. The device restarts
+
 9. Open the phone -> Apple home -> add device.
+
 10. We choose to add manually and we see something like ES ....... available, we select it, we agree of course that it is not certified and let's go .....
+
 11. As a rule, everything will pass the first time and you will immediately see it in the devices and you can turn it on and off. To check the reverse reaction, you can click on the Sonoff button to see that the status is updated ..
 
 If something went wrong (Pairing process is the most capricious) it is better to remove everything from the device, reflash it and try again
