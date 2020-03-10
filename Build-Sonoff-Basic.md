@@ -35,8 +35,10 @@ All this is necessary to put Sonoff in boot mode (GPIO0 on GND at the time of po
 If something went wrong (Pairing process is the most capricious) it is better to remove everything from the device, reflash it and try again
 In my experience, I have had a maximum of 3 attempts. although in the majority everything goes the first time
 For professionals, Pairing data is saved on the SPIFFS file system "/pair.dat". it may be that Sonoff has already saved that but Apple not. Therefore to resume Pairing error just delete this file and start over. In principle, you can uncomment a long button press
+
 // SPIFFS.remove (pair_file_name); // clean pairing data
-         // WiFi.disconnect (true); // lost saved wifi credentials
+
+// WiFi.disconnect (true); // lost saved wifi credentials
 
 then with a long press the device will forget everything
 
