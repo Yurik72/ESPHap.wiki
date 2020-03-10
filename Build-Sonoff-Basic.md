@@ -6,7 +6,7 @@ C: \ Users \ <username> \ Documents \ Arduino \ libraries
 
 4. Download or install the library https://github.com/tzapu/WiFiManager
 
-4.1 Open the sketch https://github.com/Yurik72/ESPHap/tree/master/examples/Sonoff_basic. You can  correct GPIO, different models and bulbs may differ ...
+4.1 Open the sketch https://github.com/Yurik72/ESPHap/tree/master/examples/Sonoff_basic  or https://github.com/Yurik72/ESPHap/tree/master/examples/Sonoff_basic_web  You can  correct GPIO, different models and bulbs may differ ...
 
 5. Next, prepare Sonoff, for example, see here https://medium.com/@jeffreyroshan/flashing-a-custom-firmware-to-sonoff-wifi-switch-with-arduino-ide-402e5a2f77b in detail or google
 
@@ -42,5 +42,7 @@ For professionals, Pairing data is saved on the SPIFFS file system "/pair.dat". 
 
 then with a long press the device will forget everything
 
+Note there are new version of example ##Sonoff_basic_web, which includes build in web server.
+You can manage your file content, via http:<your ip>/browse and set sonof state via http:<your ip>
 
 Well, all we disconnect USB, connect Sonoff to 220 and indulge ..
