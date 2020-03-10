@@ -42,7 +42,7 @@ For professionals, Pairing data is saved on the SPIFFS file system "/pair.dat". 
 
 then with a long press the device will forget everything
 
-Note there are new version of example Sonoff_basic_web, which includes build in web server.
+Note !! there are new version of example Sonoff_basic_web, which includes build in web server.
 You can manage your file content, via http:<your ip>/browse and set sonof state via http:<your ip>
 
 Well, all we disconnect USB, connect Sonoff to 220 and indulge ..
