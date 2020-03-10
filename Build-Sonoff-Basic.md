@@ -7,6 +7,7 @@ C: \ Users \ <username> \ Documents \ Arduino \ libraries
 4. Download or install the library https://github.com/tzapu/WiFiManager
 
 4.1 Open the sketch https://github.com/Yurik72/ESPHap/tree/master/examples/Sonoff_basic. You can  correct GPIO, different models and bulbs may differ ...
+
 5. Next, prepare Sonoff, for example, see here https://medium.com/@jeffreyroshan/flashing-a-custom-firmware-to-sonoff-wifi-switch-with-arduino-ide-402e5a2f77b in detail or google
 
 5.1. Soldering a shield
