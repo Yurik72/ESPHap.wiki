@@ -28,7 +28,7 @@ All this is necessary to put Sonoff in boot mode (GPIO0 on GND at the time of po
 
 9. Open the phone -> Apple home -> add device.
 
-10. We choose to add manually and we see something like ES ....... available, we select it, we agree of course that it is not certified and let's go .....
+10. Do a choise to add manually and we see something like ES ....... available, select it and agree of course that it is not certified, input password 11111111 and let's go .....
 
 11. As a rule, everything will pass the first time and you will immediately see it in the devices and you can turn it on and off. To check the reverse reaction, you can click on the Sonoff button to see that the status is updated ..
 
