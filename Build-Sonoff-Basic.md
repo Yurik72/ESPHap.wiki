@@ -1,4 +1,15 @@
-Instruction:
+At the moment there are two example:
+
+1. [Sonoff_basic](https://github.com/Yurik72/ESPHap/tree/master/examples/Sonoff_basic)
+
+2. [Sonoff_Basic_web](https://github.com/Yurik72/ESPHap/tree/master/examples/Sonoff_basic_web)
+
+Main difference, that web version supports embedded file browser to navigate by SPIFFS file system and Web Interface to toggle Sonoff
+
+Instruction for Sonoff_basic &Sonoff_Basic_web:
+
+
+
 1. Prepare Arduino for work with ESP8266, try look (https://randomnerdtutorials.com/how-to-install-esp8266-board-arduino-ide/)
 2. Download the library https://github.com/Yurik72/ESPHap and unzip it into the Arduino library folder. For Windows, this is usually
 C: \ Users \ <username> \ Documents \ Arduino \ libraries
@@ -44,5 +55,6 @@ then with a long press the device will forget everything
 
 Note !! there are new version of example Sonoff_basic_web, which includes build in web server.
 You can manage your file content, via http:<your ip>/browse and set sonof state via http:<your ip>
+In case of wrong pairing you just need to remove file "pair.dat". Other benefits of this version you can download this file and reuse later on any device. Device not needed to more pairing
 
 Well, all we disconnect USB, connect Sonoff to 220 and indulge ..
