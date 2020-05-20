@@ -31,13 +31,14 @@ const int relay_gpio = 12;
 5.2 Connect USB UART adapter to the Sonoff soldered shield with the following pinouts:
 
  3.3v-> 3.3v;
+
  GND-> GND;
 
  RX-> TX;
 
  TX-> RX;
 
-NOTE ! Sonoff must be disconnected from 220v!
+NOTE ! Sonoff must be disconnected from the 220v!
 
 5.3 Connect USB UART to the computer. In Arduino, select appropriate COM port and  choose ESP8285 board (ESP8285 is not mistake !!!!)
 
