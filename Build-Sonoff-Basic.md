@@ -10,7 +10,7 @@ Instruction for Sonoff_basic &Sonoff_Basic_web:
 
 
 
-1. Prepare нщгк Arduino for work with ESP8266, for instance have a look (https://randomnerdtutorials.com/how-to-install-esp8266-board-arduino-ide/)
+1. Prepare your Arduino for work with ESP8266, for instance have a look (https://randomnerdtutorials.com/how-to-install-esp8266-board-arduino-ide/)
 
 2. Download the library https://github.com/Yurik72/ESPHap and unzip it into the Arduino library folder. For Windows, this is usually
 C:\Users\<username>\Documents\Arduino\libraries
